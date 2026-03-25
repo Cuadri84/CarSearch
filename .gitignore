@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.quasar/
+.env.local
+.env.*.local
+*.local
+dist-ssr/
+*.DS_Store
